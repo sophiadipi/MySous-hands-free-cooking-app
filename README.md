@@ -14,7 +14,7 @@ For the voice demo, use desktop Chrome and allow microphone access. In Chrome on
 
 ## Project background
 
-I built MySous as a high-fidelity prototype for my Human–Computer Interaction course at Thompson Rivers University. Feedback from 19 survey respondents and three interview participants informed the design, and I tested three low-fidelity prototypes before building the web app.
+I built MySous as a high-fidelity prototype for my Human-Computer Interaction course at Thompson Rivers University. Feedback from 19 survey respondents and three interview participants informed the design, and I tested three low-fidelity prototypes before building the web app.
 
 ## Technologies
 
