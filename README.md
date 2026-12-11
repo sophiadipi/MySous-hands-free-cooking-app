@@ -4,7 +4,7 @@ MySous is a hands-free cooking web app that lets you browse recipes, save favour
 
 ## Live Demo
 
-[mysous.evolutia.ca](mysous.evolutia.ca)
+[mysous.evolutia.ca](https://mysous.evolutia.ca)
 
 ## Try cooking mode
 
